@@ -1,0 +1,100 @@
+{
+	"info": {
+		"_postman_id": "964db5ba-ff3a-4554-a143-de44f29e101e",
+		"name": "Resiliência",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "10839283"
+	},
+	"item": [
+		{
+			"name": "Score - Calcular score",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8083/score/222",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8083",
+					"path": [
+						"score",
+						"222"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Cliente - Análise de crédito",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8082/clientes/2/analise-de-credito",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8082",
+					"path": [
+						"clientes",
+						"2",
+						"analise-de-credito"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Conta - Extrato",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8081/contas/2/extrato",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8081",
+					"path": [
+						"contas",
+						"2",
+						"extrato"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Boleto - Criar novo boleto",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"convenioId\": 1,\n    \"valor\": 200.0\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/boletos",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"boletos"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
